@@ -1,0 +1,23 @@
+[project]
+name = "fake-job-detector"
+version = "0.1.0"
+description = "ML Zoomcamp 2026 midterm project: detecting fraudulent job postings"
+requires-python = ">=3.11,<3.12"
+dependencies = [
+    "fastapi>=0.119",
+    "numpy>=2.3",
+    "pandas>=2.3",
+    "scikit-learn>=1.7,<1.8",
+    "uvicorn>=0.38",
+    "xgboost-cpu>=3.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=6.30",
+    "jupyter>=1.1",
+    "matplotlib>=3.10",
+    "nbconvert>=7.16",
+    "requests>=2.32",
+    "seaborn>=0.13",
+]
