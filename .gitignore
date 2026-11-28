@@ -1,1 +1,8 @@
 .venv/
+midterm-reviews.md
+midtermreviewslist.md
+08-deep-learning/data.zip
+08-deep-learning/data/
+__pycache__/
+.ipynb_checkpoints/
+.vscode/
