@@ -3,6 +3,9 @@ midterm-reviews.md
 midtermreviewslist.md
 08-deep-learning/data.zip
 08-deep-learning/data/
+09-serverless/*.onnx
+09-serverless/*.onnx.data
+09-serverless/sample.jpeg
 __pycache__/
 .ipynb_checkpoints/
 .vscode/
